@@ -1,10 +1,10 @@
 cask "lastpass-vault" do
-  version "2.1.3"
-  sha256 "ff064f7147f2f0b90d0306053d3544df68dd0501e62d7ffd2e9513769e23fafe"
+  version "2.2.0"
+  sha256 "1d5b8dab4814c84beab820edb44a219d9f6706da1d63038eb05425153cfd224e"
 
   url "https://github.com/philippebaque/LastPass-Vault/releases/download/v#{version}/LastPass.Vault.dmg"
   name "LastPass Vault"
-  desc "Standalone native macOS LastPass client in Rust & Tauri"
+  desc "Standalone native LastPass client in Rust & Tauri"
   homepage "https://github.com/philippebaque/LastPass-Vault"
 
   app "LastPass Vault.app"
