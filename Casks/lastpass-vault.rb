@@ -1,6 +1,6 @@
 cask "lastpass-vault" do
-  version "2.2.0"
-  sha256 "1d5b8dab4814c84beab820edb44a219d9f6706da1d63038eb05425153cfd224e"
+  version "2.2.2"
+  sha256 "d80b12c3f50641aa93d52774c462ac41c645e4e65d4876882cff617c851231c0"
 
   url "https://github.com/philippebaque/LastPass-Vault/releases/download/v#{version}/LastPass.Vault.dmg"
   name "LastPass Vault"
