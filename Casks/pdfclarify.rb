@@ -1,4 +1,4 @@
-cask "pdfclarify" do
+cask "clarifypdf" do
   version "0.2.1"
   sha256 "COLLEZ_LE_SHA256_ICI"
 
