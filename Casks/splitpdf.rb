@@ -14,6 +14,8 @@ cask "splitpdf" do
     strategy :github_latest
   end
 
+  depends_on :macos
+
   app "SplitPDF.app"
 
   zap trash: [
