@@ -1,6 +1,6 @@
 cask "shrinkvideo" do
-  version "0.3.1"
-  sha256 "7efaa08510942e68ae6a5d40693e068af02a02bbbf933691c5b5278b065a3dac"
+  version "0.3.2"
+  sha256 "242ff78a47c8a7bb20ea7d76b20fd043236f0898e49db6d7a2a32af3d426310c"
 
   url "https://github.com/philippebaque/ShrinkVideo/releases/download/v#{version}/ShrinkVideo_#{version}_universal.dmg"
   name "ShrinkVideo"
