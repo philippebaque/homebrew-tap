@@ -3,9 +3,9 @@
 cask "signpdf" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.2"
-  sha256 arm:   "6e99cbde0ff82ea190959e5209df0f2dd37c14c40588f2ec84a0a14b3721053b",
-         intel: "a1cce375d093e6b0e826fc734810e6eb5e46d56067913b0a54352db97053c010"
+  version "1.0.3"
+  sha256 arm:   "1f8c247ab20de16e372bc54dd4df45d126e2a9e26c3a8b3ae3bf2cf72b8f8c31",
+         intel: "a12a3354a2a75a65ce9535f06f0f5c096ff763f96eb65c84e482d7fd322a8b72"
 
   url "https://github.com/philippebaque/SignPDF/releases/download/v#{version}/SignPDF-#{version}-mac-#{arch}.dmg"
   name "SignPDF"
