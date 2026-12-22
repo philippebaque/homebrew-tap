@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "lastpass-vault" do
-  version "2.2.4"
-  sha256 "de1d46efdb56f7edd13c05857e52cdef0ae262838968b6d5938bd0c2affa939d"
+  version "2.2.5"
+  sha256 "d0813d0ece1313e48c698513c179f6ea50eade2d439f4be6c9938b120fb1b8fe"
 
   url "https://github.com/philippebaque/LastPass-Vault/releases/download/v#{version}/LastPass.Vault.dmg"
   name "LastPass Vault"
